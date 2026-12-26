@@ -1,0 +1,5 @@
+Surviving assignments: [(2, 2, 1, 148), (2, 2, 44, 105), (2, 2, 105, 44), (2, 2, 148, 1)]
+B_1 residues: [19, 16, 12, 29, 8, 24, 30, 3, 35, 24, 29, 19, 5, 4, 27, 29, 2]
+Fixed slope 16: [6, 1, 0]
+All 324 pairs exclude affine proportionality with nonzero slope.
+Ranks: [16, 17, 17]

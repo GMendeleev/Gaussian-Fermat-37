@@ -1,0 +1,16 @@
+def Gaussian37.FieldBridge : Prop :=
+∀ (a b c : Gaussian37.GInt),
+  a ≠ 0 →
+    b ≠ 0 → c ≠ 0 → a ^ 37 + b ^ 37 = c ^ 37 → ∃ V m, 37 < m ∧ m ∈ V ∧ ∀ (v : Nat), v ∈ V → 37 < v → 2 * v - 37 ∈ V
+'Gaussian37.Residues.forced' does not depend on any axioms
+'Gaussian37.Residues.factors' does not depend on any axioms
+'Gaussian37.Residues.counts' does not depend on any axioms
+'Gaussian37.Residues.single' does not depend on any axioms
+'Gaussian37.closed_form' depends on axioms: [propext, Quot.sound]
+'Gaussian37.no_iteration' depends on axioms: [propext, Quot.sound]
+'Gaussian37.family_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaussian37.paper37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gaussian37.fermat37n (base37 : Gaussian37.Holds 37) (n : Nat) (hn : 0 < n) (a b c : Gaussian37.GInt)
+  (h : a ^ (37 * n) + b ^ (37 * n) = c ^ (37 * n)) : a * b * c = 0
+Gaussian37.paper37 (bridge : Gaussian37.FieldBridge) (n : Nat) (hn : 0 < n) (a b c : Gaussian37.GInt)
+  (h : a ^ (37 * n) + b ^ (37 * n) = c ^ (37 * n)) : a * b * c = 0
