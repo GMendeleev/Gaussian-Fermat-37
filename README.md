@@ -22,4 +22,4 @@ lean Gaussian37.lean
 
 Compare the output with [verify.log](verify.log), [audit.log](audit.log) and [lean.log](lean.log).
 
-The [Typst source](Gaussian37Reviewed.typ) and [revision notes](CHANGELOG.md) are included. This project was developed with ChatGPT assistance. Independent review of Sections 2–6 is welcome through GitHub Issues.
+The [Typst source](Gaussian37Reviewed.typ) and [revision notes](CHANGELOG.md) are included. This project was developed mostly by ChatGPT. Independent review of Sections 2–6 is welcome through GitHub Issues.
